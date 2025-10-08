@@ -1,0 +1,1 @@
+<iframe src='https://webchat.botframework.com/embed/MakanSek-bot?s=Vs6O8Qcr6CxWCwzFovaQLwHqG1l1uWCLDV3lxKo7YUGGxYNcK1KeJQQJ99BJACi5YpzAArohAAABAZBS213K.BWf18ZSBpB65UdQkNuoiNfM6MPv3I0ppOrpcvZ0XDF4OIP0nWhXWJQQJ99BJACi5YpzAArohAAABAZBS43uu'  style='min-width: 400px; width: 100%; min-height: 500px;'></iframe>
